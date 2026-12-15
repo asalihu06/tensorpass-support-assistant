@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Get help with TensorPass, AI Wallet, AI Connect, account connections and troubleshooting."
+  >
+
+  <meta name="theme-color" content="#ffffff">
+
+  <title>TensorPass Support Assistant</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+    defer>
+  </script>
+</head>
+
+<body>
+
+  <main class="support-container">
+
+    <header class="header">
+
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">T</div>
+
+        <div>
+          <h1>TensorPass Support</h1>
+          <p>AI-powered assistance</p>
+        </div>
+      </div>
+
+      <div class="status" aria-label="Support interface status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Online</span>
+      </div>
+
+    </header>
+
+    <section class="chat-section" aria-label="Customer support chat">
+
+      <aiconnect-chat
+        variant="inline"
+        mcp="/mcp"
+        title="TensorPass Support"
+        intro="Welcome! Ask me anything about TensorPass and AI Wallet."
+        placeholder="Ask a support question..."
+        suggestions='[
+          "How do I connect my AI account?",
+          "Why is my wallet not responding?",
+          "How does AI Wallet work?"
+        ]'
+        system="You are a professional TensorPass customer support assistant.
+
+        For questions about TensorPass, AI Wallet, AI Connect, account connections, billing, privacy and product functionality, use search_support_docs.
+
+        When a user reports a problem, error, failed connection, unavailable account or unresponsive website tools, use diagnose_wallet_issue.
+
+        When useful, use both tools to provide a more complete answer.
+
+        Never invent product features, policies, error meanings or troubleshooting steps.
+
+        Clearly distinguish documented information from preliminary troubleshooting suggestions.
+
+        Do not claim that a troubleshooting step has resolved an issue unless the user confirms it.
+
+        Never request passwords, wallet recovery words, sign-in tokens or API keys.
+
+        If the available information is insufficient, explain the limitation and recommend contacting TensorPass support.
+
+        Keep responses clear, friendly, concise and practical."
+        credit>
+      </aiconnect-chat>
+
+    </section>
+
+
+
+  </main>
+
+</body>
+</html>
